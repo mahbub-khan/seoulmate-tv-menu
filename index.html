@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seoulmate – TV Speisekarte</title>
+    <link
+      rel="icon"
+      href="Regular/assets/images/favicon.png"
+      type="image/png"
+    />
+    <link rel="apple-touch-icon" href="Regular/assets/images/apple-touch-icon.png" />
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("Regular/assets/fonts/Montserrat-Variable.ttf")
+          format("truetype");
+        font-weight: 100 900;
+      }
+      :root {
+        --bg: #0c211a;
+        --bg2: #123026;
+        --line: rgba(245, 236, 220, 0.14);
+        --cream: #f6eddc;
+        --dim: rgba(246, 237, 220, 0.7);
+        --red: #e8432c;
+        --saffron: #ffc83a;
+        --mint: #9ed3a4;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        font-family: "Montserrat", system-ui, sans-serif;
+        color: var(--cream);
+        background:
+          radial-gradient(
+            900px 500px at 50% 0%,
+            rgba(255, 200, 58, 0.08),
+            transparent 70%
+          ),
+          linear-gradient(180deg, var(--bg2), var(--bg));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 48px 24px 40px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        margin-bottom: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      header img {
+        height: 84px;
+        width: auto;
+      }
+      .kicker {
+        font-weight: 800;
+        font-size: 14px;
+        letter-spacing: 0.32em;
+        color: var(--saffron);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .kicker:before {
+        content: "";
+        width: 28px;
+        height: 3px;
+        border-radius: 3px;
+        background: var(--red);
+      }
+      h1 {
+        font-weight: 900;
+        font-size: clamp(34px, 6vw, 58px);
+        line-height: 1;
+        letter-spacing: 0.01em;
+      }
+      h1 span {
+        color: var(--red);
+      }
+      .sub {
+        color: var(--dim);
+        font-weight: 600;
+        font-size: 16px;
+        margin: 8px 0 36px;
+        text-align: center;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+        gap: 28px;
+        width: 100%;
+        max-width: 1240px;
+      }
+      .card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        border: 1.5px solid var(--line);
+        border-radius: 22px;
+        overflow: hidden;
+        background: rgba(246, 237, 220, 0.04);
+        transition:
+          transform 0.25s ease,
+          border-color 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+      .card:hover,
+      .card:focus-visible {
+        transform: translateY(-4px);
+        border-color: var(--saffron);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+        outline: none;
+      }
+      .preview {
+        position: relative;
+        aspect-ratio: 16/9;
+        background: #081a14;
+        border-bottom: 1.5px solid var(--line);
+      }
+      .preview iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        pointer-events: none;
+      }
+      .info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 18px 22px;
+      }
+      .info h2 {
+        font-weight: 900;
+        font-size: 22px;
+        letter-spacing: 0.02em;
+      }
+      .info p {
+        color: var(--dim);
+        font-weight: 600;
+        font-size: 14px;
+        margin-top: 4px;
+      }
+      .go {
+        flex: none;
+        font-weight: 800;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        background: var(--saffron);
+        color: #1b140a;
+        padding: 10px 16px;
+        border-radius: 999px;
+      }
+      .card.xmas .go {
+        background: var(--red);
+        color: #fff;
+      }
+      footer {
+        margin-top: 36px;
+        color: var(--dim);
+        font-size: 13px;
+        font-weight: 600;
+        text-align: center;
+        line-height: 1.6;
+      }
+      footer a {
+        color: var(--mint);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="Regular/assets/images/logo-animated.svg" alt="Seoulmate" />
+      <div>
+        <div class="kicker">TV SPEISEKARTE</div>
+        <h1>SEOULMATE</h1>
+      </div>
+    </header>
+    <p class="sub">Animiertes Menü-Board für den Bildschirm im Restaurant</p>
+
+    <main class="grid">
+      <a class="card" href="Regular/index.html">
+        <div class="preview">
+          <iframe
+            src="Regular/index.html"
+            title="Vorschau Regular"
+            loading="lazy"
+            tabindex="-1"
+          ></iframe>
+        </div>
+        <div class="info">
+          <div>
+            <h2>REGULAR</h2>
+            <p>Die ganzjährige Version</p>
+          </div>
+          <span class="go">ÖFFNEN →</span>
+        </div>
+      </a>
+      <a class="card xmas" href="Christmas/index.html">
+        <div class="preview">
+          <iframe
+            src="Christmas/index.html"
+            title="Vorschau Christmas"
+            loading="lazy"
+            tabindex="-1"
+          ></iframe>
+        </div>
+        <div class="info">
+          <div>
+            <h2>CHRISTMAS</h2>
+            <p>Weihnachtsedition mit Schnee &amp; Santa</p>
+          </div>
+          <span class="go">ÖFFNEN →</span>
+        </div>
+      </a>
+    </main>
+
+    <footer>Für Vollbild auf dem TV: Version öffnen und F11 drücken.</footer>
+  </body>
+</html>
