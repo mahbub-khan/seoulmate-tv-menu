@@ -75,6 +75,6 @@ and [ffmpeg](https://ffmpeg.org/) on your PATH.
 
 ## Credits
 
-- Logo and food photos: Seoulmate.
+- Logo and food photos: [Seoulmate](https://maps.app.goo.gl/htHVdUZz5g2RkU9i6).
 - Fonts: [Montserrat](https://fonts.google.com/specimen/Montserrat) and [Anton](https://fonts.google.com/specimen/Anton), SIL Open Font License (licence files in `assets/fonts/`).
 - 🔥 and 🌶️ icons rendered from [Noto Color Emoji](https://github.com/googlefonts/noto-emoji) (SIL Open Font License).
