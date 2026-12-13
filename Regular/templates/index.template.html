@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Seoulmate – Speisekarte (TV 1920×1080)</title>
+<meta name="viewport" content="width=1920, height=1080">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/timings.css">
+
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="sesame"></div>
+
+  <header>
+    <div class="in" style="animation-delay:.05s">{{logo}}</div>
+    <div class="in" style="animation-delay:.15s">
+      <div class="kicker">WELCHES IST DEIN</div>
+      <div class="title"><span class="word">SEOULMATE</span><span class="q">?</span></div>
+    </div>
+  </header>
+
+  <section class="bowls">
+    <div class="row6">{{cards6}}</div>
+    <div class="info in" style="animation-delay:1s">
+      <div class="half f1"><span class="tag">GEFÜLLT MIT</span>
+        {{filling}}</div>
+      <div class="div"></div>
+      <div class="half fs"><span class="tag m">HOMEMADE SAUCES</span>
+        {{saucebar}}</div>
+    </div>
+  </section>
+
+  <section class="specials">
+    {{specials}}
+  </section>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

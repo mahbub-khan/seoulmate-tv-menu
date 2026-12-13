@@ -1,0 +1,140 @@
+{
+  "theme": "christmas",
+  "loop_seconds": 24,
+  "filling": ["REIS", "JAPCHAE", "RETTICH", "GURKEN"],
+  "sauces": [
+    {
+      "name": "YANGNYEOM",
+      "color": "#D8332A",
+      "text_color": "#FFFFFF"
+    },
+    {
+      "name": "SOY GARLIC",
+      "color": "#8A4B23",
+      "text_color": "#FFFFFF"
+    },
+    {
+      "name": "CREAM ONION",
+      "color": "#EDE3C6",
+      "text_color": "#14261F"
+    }
+  ],
+  "top_row": [
+    {
+      "code": "K1",
+      "name": "BULGOGI",
+      "image": "bulgogi.webp",
+      "price": "12,90",
+      "description": "MARINIERTES RINDFLEISCH NACH KOREANISCHER ART",
+      "homemade_sauce": false
+    },
+    {
+      "code": "K2",
+      "name": "FRIED TOFU",
+      "image": "tofu.webp",
+      "price": "11,50",
+      "description": "TOFU",
+      "homemade_sauce": true
+    },
+    {
+      "code": "K3",
+      "name": "DAKGALBI",
+      "image": "dakgalbi.webp",
+      "price": "12,50",
+      "description": "SCHARF ANGEBRATENES HÄHNCHEN",
+      "homemade_sauce": false
+    },
+    {
+      "code": "K4",
+      "name": "FRIED CAULI.",
+      "image": "cauliflower.webp",
+      "price": "11,50",
+      "description": "BLUMENKOHL",
+      "homemade_sauce": true
+    },
+    {
+      "code": "K5",
+      "name": "FRIED CHICKEN",
+      "image": "fried-chicken.webp",
+      "price": "12,90",
+      "description": "HÄHNCHEN",
+      "homemade_sauce": true
+    },
+    {
+      "code": "K7",
+      "name": "FRIED SHRIMP",
+      "image": "shrimp.webp",
+      "price": "13,50",
+      "description": "GARNELEN",
+      "homemade_sauce": true
+    }
+  ],
+  "bottom_row": [
+    {
+      "code": "K6",
+      "name": "BIBIMBAP",
+      "image": "bibimbap.webp",
+      "price": "11,50",
+      "description": "REIS, SPINAT, KAROTTEN, RETTICH, GURKE",
+      "options": [
+        {
+          "label": "TOFU",
+          "vegan": true,
+          "extra": ""
+        },
+        {
+          "label": "RINDFLEISCH",
+          "extra": "+2"
+        },
+        {
+          "label": "HÄHNCHEN",
+          "extra": "+2"
+        }
+      ],
+      "spicy": false,
+      "focus_start": 5.0
+    },
+    {
+      "code": "K8",
+      "name": "RABOKKI",
+      "image": "rabokki.webp",
+      "price": "11,50",
+      "description": "",
+      "options": [
+        {
+          "label": "TTEOKBOKKI"
+        },
+        {
+          "label": "RAMEN"
+        },
+        {
+          "label": "EI"
+        },
+        {
+          "label": "GESCHM. KÄSE"
+        }
+      ],
+      "spicy": true,
+      "focus_start": 2.5
+    },
+    {
+      "code_image": "japchae-korean.png",
+      "code_alt": "잡채",
+      "name": "JAPCHAE",
+      "image": "japchae.webp",
+      "price": "6,00",
+      "description": "SÜSSKARTOFFEL-GLASNUDELN MIT",
+      "description_nowrap": true,
+      "options": [
+        {
+          "label": "GEDÜNSTETEN KAROTTEN"
+        },
+        {
+          "label": "EINGELEGTEM SPINAT"
+        }
+      ],
+      "spicy": false,
+      "focus_start": 0.0
+    }
+  ]
+}
